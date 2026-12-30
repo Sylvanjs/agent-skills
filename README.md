@@ -7,6 +7,7 @@ A public collection of focused, reusable agent skills. Each skill lives in `skil
 | Skill | Purpose | Entry point |
 | --- | --- | --- |
 | Research Log | Create clear, evidence-oriented daily research and project logs | [`skills/research-log/SKILL.md`](skills/research-log/SKILL.md) |
+| SLAM Demo Pipeline | End-to-end ROS 2 SLAM/Nav2 mapping, 5 cm 2D/3D demos, 1080p video, and automated QA | [`skills/slam-demo-pipeline/SKILL.md`](skills/slam-demo-pipeline/SKILL.md) |
 
 ## Use
 
